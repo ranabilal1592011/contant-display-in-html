@@ -1,0 +1,54 @@
+.pimg1, .pimg2, .pimg3{
+    position: relative;
+    opacity: 0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.pimg1{
+    background-image: url("images (3).jpeg");
+    min-height: 100%;
+}
+.pimg2{
+    background-image: url("images (3).jpeg");
+    min-height: 400px;
+}.pimg3{
+    background-image: url("images (3).jpeg");
+    min-height: 400px;
+}
+.section{
+    text-align: center;
+    padding:50px 80px;
+}
+.section-light{
+    background-color: aquamarine;
+    color: black;
+}
+.section-dark{
+    background-color: blue;
+    color: cadetblue;
+}
+.ptext{
+    position: absolute;
+    top: 50px;
+    width: 100px;
+    text-align: center;
+    color: teal;
+    font-size: 27px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+.ptext .border{
+    background-color: black;
+    color: bisque;
+    padding: 20px;
+}
+.ptext .border .trans{
+    background-color: transparent;
+}
+@media(max-width:568px){
+    .pimg1, .pimg2, .pimg3{
+        background-attachment: scroll;
+    }
+}
